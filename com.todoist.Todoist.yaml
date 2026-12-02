@@ -43,9 +43,9 @@ modules:
       - type: extra-data
         only-arches: [aarch64]
         filename: todoist.AppImage
-        url: https://electron-dl.todoist.net/linux/Todoist-linux-9.36.4-arm64-latest.AppImage
-        sha256: 3b08521cb918661afb7ff59c45dfb0cf23c37495648832b02396a66fdaac2be0
-        size: 137664282
+        url: https://electron-dl.todoist.net/linux/Todoist-linux-9.37.0-arm64-latest.AppImage
+        sha256: 74ef2d4b17697abbb5f950cd26573d252ea1a5adda2c461befbbb0afadde789b
+        size: 134147499
         x-checker-data:
           type: electron-updater
           url: https://electron-dl.todoist.net/linux/latest-linux-arm64.yml
